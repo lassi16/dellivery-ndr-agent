@@ -99,6 +99,8 @@ Results are in [docs/eval-report.md](docs/eval-report.md).
 
 **Railway:** New project from this repository, add Postgres, and set the variables from `.env.example`.
 
+**Vercel (optional):** import this repository. `vercel.json` serves the pages there and passes every `/api` call to the Render app, so there is still one server and one database. If your Render address differs, change it in `vercel.json`.
+
 Use a single instance that stays awake.
 
 ## Known limits
