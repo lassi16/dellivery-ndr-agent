@@ -2,6 +2,8 @@
 
 **Live:** https://dellivery-ndr-agent-zhbg.onrender.com · [Architecture](ARCHITECTURE.md)
 
+**Reviewer login:** ID `reviewer`, password `rescue-parcel-2712`. A public demo login for the sandbox desk.
+
 Chats with customers whose cash-on-delivery parcel could not be delivered, fixes the problem in English, Hinglish, Hindi or Tamil, and writes the result to the TMS exactly once. The ops desk sees every chat and can take over.
 
 ## Run it
