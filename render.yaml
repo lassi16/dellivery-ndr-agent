@@ -4,6 +4,7 @@ databases:
   - name: ndr-db
     plan: free
     region: singapore
+    ipAllowList: [] # only the app can reach the database
 services:
   - type: web
     name: dellivery-ndr-agent
