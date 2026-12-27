@@ -6,6 +6,25 @@
 
 Chats with customers whose cash-on-delivery parcel could not be delivered, fixes the problem in English, Hinglish, Hindi or Tamil, and writes the result to the TMS exactly once. The ops desk sees every chat and can take over.
 
+## Feature status
+
+| Feature | Status |
+| --- | --- |
+| Chat in English, Hinglish, Hindi and Tamil | Working |
+| Re-attempt, address fix, switch to prepaid, return, STOP | Working, 10 of 10 live test chats passed |
+| Write-back to the TMS with retries and read-back | Working |
+| Test hooks `/api/eval/conversations` | Working, on in the live app |
+| Ops desk, takeover, metrics, Two sides, Live run | Working |
+| Automatic first messages | Working, switched on from the desk |
+| AI reading of unclear messages (Groq) | Working, 10 of 10 on a small check |
+| Native review of Hindi and Tamil, quiet hours | Not done |
+
+## AI usage log
+
+- **Building:** Claude (Anthropic) wrote the code, tests and documents, directed by the author, who chose the goals, look, providers and hosting.
+- **Research:** Claude compared LLM providers and hosts, and tested the TMS sandbox for quirks.
+- **Inside the app:** Groq's `openai/gpt-oss-120b`, with `gpt-oss-20b` as spare, classifies messages the built-in rules are unsure about. It never writes to customers or the TMS, and personal details are masked first.
+
 ## Run it
 
 Needs Node 20 or newer. There is no database to install.
