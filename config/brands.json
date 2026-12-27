@@ -1,0 +1,11 @@
+{
+  "default": {
+    "tone": "warm",
+    "languages": ["en", "hinglish", "hi", "ta"],
+    "allowed_actions": ["reattempt", "address", "prepaid", "rto"]
+  },
+  "brands": {
+    "Lenskart Lite": { "tone": "formal" },
+    "Bombay Shaving Co": { "tone": "formal" }
+  }
+}

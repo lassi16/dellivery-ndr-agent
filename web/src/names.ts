@@ -1,0 +1,3 @@
+export const REASON: Record<string, string> = { CUSTOMER_NOT_REACHABLE: 'Not reachable', ADDRESS_ISSUE: 'Address issue', FUTURE_DELIVERY_REQUESTED: 'Asked for later', CUSTOMER_REFUSED: 'Refused', COD_NOT_READY: 'Cash not ready' };
+export const LANG: Record<string, string> = { en: 'English', hinglish: 'Hinglish', hi: 'Hindi', ta: 'Tamil' };
+export const CLAIM: Record<string, string> = { was_home: 'Was at home', no_visit: 'Nobody came', no_call: 'Nobody called', not_refused: 'Never refused', did_not_postpone: 'Never asked for later', had_cash: 'Had the cash', address_right: 'Address is right' };

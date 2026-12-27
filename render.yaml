@@ -1,0 +1,21 @@
+# Render blueprint on the free plans: one web service and one Postgres database.
+# A free database expires 30 days after it is created. To run longer, change its plan to basic-256mb before then.
+databases:
+  - name: ndr-db
+    plan: free
+    region: singapore
+services:
+  - type: web
+    name: dellivery-ndr-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /healthz
+    envVars:
+      - { key: DATABASE_URL, fromDatabase: { name: ndr-db, property: connectionString } }
+      - { key: APP_SECRET, generateValue: true }
+      - { key: OPS_PASSWORD, sync: false }
+      - { key: TMS_API_KEY, sync: false }
+      - { key: GROQ_API_KEY, sync: false }
+      - { key: EVAL_HOOKS, value: "1" }
+      - { key: KEEP_AWAKE, value: "1" } # a free service sleeps after 15 quiet minutes, which would stop reminders and retries
